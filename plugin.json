@@ -1,0 +1,17 @@
+{
+  "name": "res-second-order-consequences-map",
+  "displayName": "Mapping Second- and Third-Order Consequences of Major Decisions (Lập bản đồ hệ quả bậc hai và bậc ba cho các quyết định lớn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-second-order-consequences-map",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Mapping Second- and Third-Order Consequences of Major Decisions | Lập bản đồ hệ quả bậc hai và bậc ba cho các quyết định lớn - Truy vết có hệ thống các hiệu ứng lan tỏa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-second-order-consequences-map (Lập bản đồ hệ quả bậc hai và bậc ba cho các quyết định lớn) to my current task",
+    "Validate inputs and checklist for res-second-order-consequences-map"
+  ]
+}
